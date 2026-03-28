@@ -1,0 +1,27 @@
+﻿body {
+    background-color:rgb(242, 217 , 212)
+}
+table {
+  width: 650px;
+  padding: auto;
+  margin: auto;
+  border: 7px outset whitesmoke; 
+}
+th{
+    border: 1px solid gray ;
+}
+td {
+  border: 1px solid gray;
+
+}
+caption {
+  color:crimson;
+  font-size: 20px;
+}
+.period {
+  font-weight: bold;
+  color:antiquewhite;
+  background-color: indianred;
+  width: 150px;
+  text-align: center;
+}
